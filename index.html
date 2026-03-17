@@ -174,6 +174,140 @@
     margin-top: 4px;
   }
 
+  /* ─── HOTELS ─── */
+  .hotels-section { background: var(--fog); border-top: 1px solid var(--mist); border-bottom: 1px solid var(--mist); }
+
+  .town-tabs {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--mist);
+    padding-bottom: 1.25rem;
+  }
+  .town-tab {
+    padding: 8px 20px;
+    font-family: var(--sans); font-size: 0.78rem; font-weight: 500;
+    letter-spacing: 0.04em; text-transform: uppercase;
+    border: 1px solid var(--mist); background: transparent;
+    color: var(--stone); cursor: pointer; transition: all 0.15s;
+  }
+  .town-tab:hover { border-color: var(--ocean); color: var(--ocean); }
+  .town-tab.active { background: var(--ocean); border-color: var(--ocean); color: #fff; }
+
+  .town-pane { display: none; }
+  .town-pane.active { display: block; }
+
+  .hotels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .hotel-card {
+    background: var(--cream);
+    border: 1px solid var(--mist);
+    padding: 1.25rem;
+    transition: all 0.2s;
+    display: flex; flex-direction: column;
+  }
+  .hotel-card:hover {
+    border-color: var(--ocean);
+    box-shadow: 0 4px 16px rgba(45,90,110,0.1);
+    transform: translateY(-2px);
+  }
+  .hotel-tier {
+    font-size: 0.62rem; font-weight: 500; letter-spacing: 0.12em;
+    text-transform: uppercase; margin-bottom: 8px;
+    padding: 3px 8px; display: inline-block; width: fit-content;
+  }
+  .tier-luxury { background: #f0e8d8; color: #8a5a1a; }
+  .tier-mid { background: #e5eef4; color: var(--ocean); }
+  .tier-value { background: #e8f2e8; color: var(--moss); }
+  .hotel-name {
+    font-family: var(--serif); font-size: 1.05rem; font-weight: 400;
+    color: var(--ink); margin-bottom: 6px;
+  }
+  .hotel-desc {
+    font-size: 0.82rem; color: var(--stone); line-height: 1.6;
+    font-weight: 300; flex: 1; margin-bottom: 1rem;
+  }
+  .hotel-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em;
+    color: var(--ocean); text-decoration: none;
+    border-bottom: 1px solid rgba(45,90,110,0.3);
+    padding-bottom: 1px; transition: border-color 0.15s; width: fit-content;
+    margin-top: auto;
+  }
+  .hotel-link:hover { border-color: var(--ocean); }
+  .hotel-nights {
+    font-size: 0.68rem; color: var(--stone); margin-top: 4px;
+    font-weight: 300;
+  }
+  .town-intro {
+    font-size: 0.85rem; color: var(--stone); font-weight: 300;
+    margin-bottom: 1.5rem; padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--mist);
+  }
+
+  /* ─── TOURS ─── */
+  .tours-section { background: var(--cream); border-top: 1px solid var(--mist); }
+
+  .tours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+  }
+  .tour-card {
+    background: var(--fog);
+    border: 1px solid var(--mist);
+    padding: 1.25rem;
+    transition: all 0.2s;
+    display: flex; flex-direction: column;
+  }
+  .tour-card:hover {
+    border-color: var(--ocean);
+    box-shadow: 0 4px 16px rgba(45,90,110,0.1);
+    transform: translateY(-2px);
+  }
+  .tour-day-badge {
+    font-size: 0.62rem; font-weight: 500; letter-spacing: 0.12em;
+    text-transform: uppercase; margin-bottom: 8px;
+    padding: 3px 8px; display: inline-block; width: fit-content;
+    background: #e5eef4; color: var(--ocean);
+  }
+  .tour-name {
+    font-family: var(--serif); font-size: 1.05rem; font-weight: 400;
+    color: var(--ink); margin-bottom: 4px;
+  }
+  .tour-company {
+    font-size: 0.75rem; font-weight: 500; color: var(--stone);
+    text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px;
+  }
+  .tour-desc {
+    font-size: 0.82rem; color: var(--stone); line-height: 1.6;
+    font-weight: 300; flex: 1; margin-bottom: 1rem;
+  }
+  .tour-meta {
+    display: flex; gap: 1rem; flex-wrap: wrap;
+    font-size: 0.72rem; color: var(--stone);
+    border-top: 1px solid var(--mist); padding-top: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  .tour-meta span { display: flex; align-items: center; gap: 4px; }
+  .tour-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em;
+    color: var(--ocean); text-decoration: none;
+    border-bottom: 1px solid rgba(45,90,110,0.3);
+    padding-bottom: 1px; transition: border-color 0.15s; width: fit-content;
+  }
+  .tour-link:hover { border-color: var(--ocean); }
+  .must-book {
+    display: inline-block; font-size: 0.6rem; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    background: #fdf1e0; color: var(--amber);
+    padding: 2px 7px; margin-left: 6px; vertical-align: middle;
+  }
+
   /* ─── SECTION SHELLS ─── */
   section { padding: 5rem 8vw; }
 
@@ -522,10 +656,20 @@
       </div>
     </div>
 
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
     <a class="hero-cta" href="#itinerary">
       View the plan
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8l5 5 5-5"/></svg>
     </a>
+    <a class="hero-cta" href="#hotels">
+      Find hotels
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8l5 5 5-5"/></svg>
+    </a>
+    <a class="hero-cta" href="#tours">
+      Book tours
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8l5 5 5-5"/></svg>
+    </a>
+    </div>
   </div>
 
   <div class="hero-footer">
@@ -996,6 +1140,139 @@
 </section>
 
 
+<!-- ═══ TOURS ═══ -->
+<section class="tours-section reveal" id="tours">
+  <p class="section-label">Book ahead</p>
+  <h2 class="section-title">Tours &amp; experiences</h2>
+  <p style="font-size:0.85rem;color:var(--stone);font-weight:300;margin-bottom:2rem;margin-top:-1.5rem">These 9 operators cover every guided experience on the trip. The ones marked <span class="must-book">Book early</span> sell out weeks or months ahead in summer — don't leave these to chance.</p>
+
+  <div class="tours-grid">
+
+    <!-- DAY 1 -->
+    <div class="tour-card">
+      <span class="tour-day-badge">Day 1 · St. John's</span>
+      <div class="tour-name">O'Brien's Whale &amp; Bird Tours <span class="must-book">Book early</span></div>
+      <div class="tour-company">Witless Bay Ecological Reserve</div>
+      <div class="tour-desc">Voted Newfoundland's top boat tour for 40+ years. 2-hour award-winning trip to the Witless Bay Ecological Reserve — humpback whales, 500,000+ Atlantic puffins, and icebergs in season. Transport Canada certified vessel with heated cabin and canteen.</div>
+      <div class="tour-meta">
+        <span>⏱ 2 hrs</span>
+        <span>💰 ~$50–$75/adult</span>
+        <span>📅 May–Sept</span>
+      </div>
+      <a class="tour-link" href="https://www.obriensboattours.com" target="_blank">obriensboattours.com ↗</a>
+    </div>
+
+    <div class="tour-card">
+      <span class="tour-day-badge">Day 1 · St. John's</span>
+      <div class="tour-name">Gatherall's Puffin &amp; Whale Watch</div>
+      <div class="tour-company">Bay Bulls, Witless Bay</div>
+      <div class="tour-desc">Top 1% of things to do worldwide (TripAdvisor). 40 years of daily tours out of Bay Bulls. Puffins guaranteed; whales and icebergs in season. Entertaining and educational crew, singing guides, large stable vessel. Great alternative if O'Brien's is full.</div>
+      <div class="tour-meta">
+        <span>⏱ 1.5–2 hrs</span>
+        <span>💰 ~$50–$70/adult</span>
+        <span>📅 May–Sept</span>
+      </div>
+      <a class="tour-link" href="https://gatheralls.com" target="_blank">gatheralls.com ↗</a>
+    </div>
+
+    <!-- DAY 2 -->
+    <div class="tour-card">
+      <span class="tour-day-badge">Day 2 · Trinity</span>
+      <div class="tour-name">Trinity Eco-Tours — Zodiac Ocean Safari <span class="must-book">Book early</span></div>
+      <div class="tour-company">Trinity, Bonavista Peninsula</div>
+      <div class="tour-desc">Small-group Zodiac tours led by Skipper Bob — experience the largest annual whale migration in the northern hemisphere. Humpbacks, fin, sperm and minke whales; puffins, eagles, gannets. Featured by Washington Post and ABC News. World Cetacean Alliance partner. Also offers ATV and kayak tours.</div>
+      <div class="tour-meta">
+        <span>⏱ 2–3 hrs</span>
+        <span>💰 See website</span>
+        <span>📅 May–Oct</span>
+      </div>
+      <a class="tour-link" href="https://trinityecotours.com" target="_blank">trinityecotours.com ↗</a>
+    </div>
+
+    <div class="tour-card">
+      <span class="tour-day-badge">Day 2 · Trinity</span>
+      <div class="tour-name">Rising Tide Theatre — Dinner Theatre <span class="must-book">Book early</span></div>
+      <div class="tour-company">Trinity Arts Centre</div>
+      <div class="tour-desc">Professional theatre company operating since 1978. Summer festival of plays celebrating Newfoundland history and culture. The New Founde Lande Trinity Pageant (outdoor walking show, Wed &amp; Sat) is not to be missed. Dinner theatre ~$75/adult including HST. Regular plays from $42. Season announced May each year.</div>
+      <div class="tour-meta">
+        <span>⏱ ~2.5 hrs</span>
+        <span>💰 $42–$75/adult</span>
+        <span>📅 Jun–Aug</span>
+      </div>
+      <a class="tour-link" href="https://www.risingtidetheatre.com" target="_blank">risingtidetheatre.com ↗</a>
+    </div>
+
+    <!-- DAY 4 -->
+    <div class="tour-card">
+      <span class="tour-day-badge">Day 4 · Twillingate</span>
+      <div class="tour-name">Twillingate Adventure Tours <span class="must-book">Book early</span></div>
+      <div class="tour-company">Twillingate Islands</div>
+      <div class="tour-desc">Aboard the Twillingate Spirit rigid hull Zodiac — icebergs, whales, seabirds and dramatic coastal scenery around the Twillingate Islands. Afterwards, relax at Annie's Harbour Restaurant for fresh local seafood. Book via website or call directly. Group and private tour rates available.</div>
+      <div class="tour-meta">
+        <span>⏱ 2–2.5 hrs</span>
+        <span>💰 See website</span>
+        <span>📅 May–Oct</span>
+      </div>
+      <a class="tour-link" href="https://twillingateadventuretours.com" target="_blank">twillingateadventuretours.com ↗</a>
+    </div>
+
+    <div class="tour-card">
+      <span class="tour-day-badge">Day 4 · Twillingate</span>
+      <div class="tour-name">Prime Berth — Fishery Heritage &amp; Boat Tours</div>
+      <div class="tour-company">Main Tickle, Twillingate</div>
+      <div class="tour-desc">Twillingate's #1 TripAdvisor attraction. Captain Dave Boyd's living museum of outport fishing heritage plus private iceberg and coastal boat tours. Tours include the rugged coastline, nesting birds on the Baccy Islands, and cod fishing in season. An award-winning photographer, Dave also helps you get the best shots.</div>
+      <div class="tour-meta">
+        <span>⏱ Flexible</span>
+        <span>💰 Call for rates</span>
+        <span>📅 May–Oct</span>
+      </div>
+      <a class="tour-link" href="https://www.primeberth.com" target="_blank">primeberth.com ↗</a>
+    </div>
+
+    <!-- DAY 5-6 -->
+    <div class="tour-card">
+      <span class="tour-day-badge">Days 5–6 · Gros Morne</span>
+      <div class="tour-name">BonTours — Western Brook Pond <span class="must-book">Book early</span></div>
+      <div class="tour-company">Rocky Harbour / Norris Point</div>
+      <div class="tour-desc">Family-owned since 1975. The official boat tour operator for Western Brook Pond — the crown jewel of Gros Morne. 2-hr tour through billion-year-old cliffs and cascading waterfalls. Also operates Bonne Bay boat tours, evening sunset cruises and the Cat Stop Waterfront Pub. Canadian Signature Experience. Book weeks ahead — minimum 15 passengers to depart.</div>
+      <div class="tour-meta">
+        <span>⏱ 2 hrs (+ 45 min walk in)</span>
+        <span>💰 See website</span>
+        <span>📅 Mid May–Mid Oct</span>
+      </div>
+      <a class="tour-link" href="https://bontours.ca" target="_blank">bontours.ca ↗</a>
+    </div>
+
+    <div class="tour-card">
+      <span class="tour-day-badge">Days 5–6 · Gros Morne</span>
+      <div class="tour-name">Wild Gros Morne — Zodiac, Kayak &amp; Hiking</div>
+      <div class="tour-company">Shoal Brook / Bonne Bay</div>
+      <div class="tour-desc">Top-rated local operator for Bonne Bay Zodiac tours, sea kayaking, guided Tablelands hikes, ATV tours and fishing charters. The "Sea to Summit" combo (morning kayak + afternoon Tablelands hike) is their signature full-day experience. Family-run by locals who live here year-round. Largest kayak fleet in the park.</div>
+      <div class="tour-meta">
+        <span>⏱ 2 hrs – full day</span>
+        <span>💰 See website</span>
+        <span>📅 May–Oct</span>
+      </div>
+      <a class="tour-link" href="https://www.wildgrosmorne.com" target="_blank">wildgrosmorne.com ↗</a>
+    </div>
+
+    <div class="tour-card">
+      <span class="tour-day-badge">Days 5–6 · Gros Morne</span>
+      <div class="tour-name">Gros Morne Adventures — Sea Kayak &amp; Indigenous Tours</div>
+      <div class="tour-company">Norris Point, Bonne Bay</div>
+      <div class="tour-desc">Paddle Canada certified guides on Bonne Bay — minke whales, bald eagles, kelp beds and Tablelands views from the water. Also offers unique Mi'kmaq Indigenous cultural experiences and multi-day guided hiking packages. Operating since the 1990s. Café on-site. Great for families with morning calm-water tours.</div>
+      <div class="tour-meta">
+        <span>⏱ 2 hrs – multi-day</span>
+        <span>💰 See website</span>
+        <span>📅 Jun–Sept</span>
+      </div>
+      <a class="tour-link" href="https://grosmorneadventures.com" target="_blank">grosmorneadventures.com ↗</a>
+    </div>
+
+  </div>
+</section>
+
+
 <!-- ═══ MAP ═══ -->
 <section class="map-section reveal" id="map">
   <div class="map-section-inner">
@@ -1011,6 +1288,174 @@
       <div class="map-legend-item">
         <svg width="28" height="10" viewBox="0 0 28 10"><line x1="0" y1="5" x2="28" y2="5" stroke="#2d5a6e" stroke-width="2" stroke-dasharray="5,3"/></svg>
         Driving route
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ HOTELS ═══ -->
+<section class="hotels-section reveal" id="hotels">
+  <p class="section-label">Where to stay</p>
+  <h2 class="section-title">Hotel &amp; inn recommendations</h2>
+
+  <div class="town-tabs">
+    <button class="town-tab active" onclick="showTown(0,this)">St. John's · Night 1</button>
+    <button class="town-tab" onclick="showTown(1,this)">Trinity · Night 2</button>
+    <button class="town-tab" onclick="showTown(2,this)">Twillingate · Nights 3–4</button>
+    <button class="town-tab" onclick="showTown(3,this)">Rocky Harbour · Nights 5–7</button>
+  </div>
+
+  <!-- ST JOHN'S -->
+  <div class="town-pane active" id="town-0">
+    <p class="town-intro">Canada's oldest city has a range of great options from historic boutique inns to polished hotels — all within easy reach of Signal Hill and the waterfront.</p>
+    <div class="hotels-grid">
+      <div class="hotel-card">
+        <span class="hotel-tier tier-luxury">Luxury</span>
+        <div class="hotel-name">JAG Boutique Hotel</div>
+        <div class="hotel-desc">St. John's premier hotel — rock-and-roll themed, downtown location, indoor pool, live music venue and the acclaimed Exile Restaurant. Rated 4.5★ on TripAdvisor.</div>
+        <div class="hotel-nights">115 George St W · ~$199–$999/night</div>
+        <a class="hotel-link" href="https://jaghotel.ca" target="_blank">jaghotel.ca ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-luxury">Luxury</span>
+        <div class="hotel-name">Ryan Mansion</div>
+        <div class="hotel-desc">5-star boutique inn in the heritage district — grand staircase built by the same craftsmen who fitted the Titanic, spa baths with heated marble floors, full hot breakfast. Royal Visit preferred Inn.</div>
+        <div class="hotel-nights">Rennies Mill Rd · Call for rates</div>
+        <a class="hotel-link" href="http://www.ryanmansion.com" target="_blank">ryanmansion.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-mid">Mid-range</span>
+        <div class="hotel-name">Murray Premises Hotel</div>
+        <div class="hotel-desc">National Historic Site on the harbour — 69 unique rooms with exposed 19th-century beams, electric fireplaces and air-massage tubs. Complimentary continental breakfast. Accommodator of the Year 2017.</div>
+        <div class="hotel-nights">5 Becks Cove · ~$139–$309/night</div>
+        <a class="hotel-link" href="https://murraypremiseshotel.com" target="_blank">murraypremiseshotel.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-mid">Mid-range</span>
+        <div class="hotel-name">Blue on Water</div>
+        <div class="hotel-desc">Stylish boutique hotel on the waterfront, 3-min walk from the Convention Centre. Highly rated for couples. Harbour view rooms available. Modern rooms with great city access.</div>
+        <div class="hotel-nights">319 Water St · ~$179–$350/night</div>
+        <a class="hotel-link" href="https://www.blueonwater.com" target="_blank">blueonwater.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-value">B&amp;B / Value</span>
+        <div class="hotel-name">Leaside Manor</div>
+        <div class="hotel-desc">Warm, family-run 20-room B&amp;B with lovely décor, local art, soaker tubs and a very generous cooked breakfast. Great value and a more personal experience than the big hotels.</div>
+        <div class="hotel-nights">38 Military Rd · ~$139–$189/night</div>
+        <a class="hotel-link" href="https://www.leasidemanor.com" target="_blank">leasidemanor.com ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRINITY -->
+  <div class="town-pane" id="town-1">
+    <p class="town-intro">Trinity is tiny — there are only a handful of places to stay, but they're exceptional. Book as early as possible; these fill up by May for July/August.</p>
+    <div class="hotels-grid">
+      <div class="hotel-card">
+        <span class="hotel-tier tier-luxury">Top pick</span>
+        <div class="hotel-name">Artisan Inn &amp; Twine Loft</div>
+        <div class="hotel-desc">The landmark inn in Trinity — award-winning, in heritage properties right in the village. Attached Twine Loft dining room is built over the water. Perfect base for Skerwink, Bonavista and Elliston day trips. Lonely Planet featured.</div>
+        <div class="hotel-nights">Trinity · ~$125–$425/night</div>
+        <a class="hotel-link" href="https://www.trinityvacations.com" target="_blank">trinityvacations.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-luxury">Top pick</span>
+        <div class="hotel-name">Fishers' Loft Inn</div>
+        <div class="hotel-desc">4.5-star inn in Port Rexton — right across from the Skerwink Trail. Traditional saltbox architecture, handcrafted furniture, organic kitchen garden, 4-course dinners by reservation. National Geographic Traveller top 15 in Canada.</div>
+        <div class="hotel-nights">Port Rexton · ~$185–$280/night</div>
+        <a class="hotel-link" href="https://fishersloft.com" target="_blank">fishersloft.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-mid">Mid-range</span>
+        <div class="hotel-name">Eriksen Premises</div>
+        <div class="hotel-desc">Beautifully restored 4-star heritage inn with harbour views. Sophia's restaurant on-site for lunch and dinner. Consistently described as a trip highlight. Part of the Trinity Vacations family.</div>
+        <div class="hotel-nights">Trinity · ~$140–$220/night</div>
+        <a class="hotel-link" href="https://www.trinityvacations.com" target="_blank">trinityvacations.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-value">Value</span>
+        <div class="hotel-name">Bishop White Manor</div>
+        <div class="hotel-desc">Good-value 3-star inn right in the village of Trinity. Family rooms available, free WiFi, walking distance to Rising Tide Theatre and the heritage sites. Solid budget-friendly option.</div>
+        <div class="hotel-nights">Trinity · ~$100–$160/night</div>
+        <a class="hotel-link" href="https://www.trinityexperience.com" target="_blank">trinityexperience.com ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TWILLINGATE -->
+  <div class="town-pane" id="town-2">
+    <p class="town-intro">Twillingate is a small island town — there aren't many options, but what's here is charming and perfectly positioned for iceberg and whale watching.</p>
+    <div class="hotels-grid">
+      <div class="hotel-card">
+        <span class="hotel-tier tier-luxury">Top pick</span>
+        <div class="hotel-name">Anchor Inn Hotel &amp; Annex</div>
+        <div class="hotel-desc">Award-winning oceanfront hotel — the main stay in Twillingate. Harbour-view rooms, Georgie's Restaurant for seafood, Captain's Pub for live entertainment. Whales and icebergs sometimes visible from rooms.</div>
+        <div class="hotel-nights">Twillingate · ~$175–$225/night</div>
+        <a class="hotel-link" href="https://twillingate.com" target="_blank">twillingate.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-mid">Mid-range</span>
+        <div class="hotel-name">Hodge Premises Inn</div>
+        <div class="hotel-desc">Beautifully restored heritage property under the same Anchor Inn Hospitality group. More intimate than the main hotel, with continental breakfast included. A lovely quieter option in the heart of town.</div>
+        <div class="hotel-nights">Twillingate · ~$145–$195/night</div>
+        <a class="hotel-link" href="https://twillingate.com" target="_blank">twillingate.com ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-mid">Mid-range</span>
+        <div class="hotel-name">Harbour Lights Inn &amp; Oceanside Suites</div>
+        <div class="hotel-desc">Historic inn in the centre of town, next to Annie's Harbour Restaurant. Self-contained suites available. Complimentary breakfast at Annie's included. Book here and get $10 off Twillingate Adventure Tours.</div>
+        <div class="hotel-nights">Twillingate · ~$130–$185/night</div>
+        <a class="hotel-link" href="https://www.harbourlightsinn.ca" target="_blank">harbourlightsinn.ca ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-value">B&amp;B / Value</span>
+        <div class="hotel-name">Whitsha Inn B&amp;B</div>
+        <div class="hotel-desc">Highly rated B&amp;B with ocean views and homemade breakfasts — partridge berry pancakes a highlight. Spacious, tastefully decorated rooms. Wonderful hosts with great local activity recommendations.</div>
+        <div class="hotel-nights">Twillingate · ~$110–$150/night</div>
+        <a class="hotel-link" href="https://www.whitsha.com" target="_blank">whitsha.com ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROCKY HARBOUR -->
+  <div class="town-pane" id="town-3">
+    <p class="town-intro">You have three nights here — worth splurging a little. Norris Point (8 km south) is quieter and arguably more scenic; Rocky Harbour is more central with more dining options. Both work perfectly.</p>
+    <div class="hotels-grid">
+      <div class="hotel-card">
+        <span class="hotel-tier tier-luxury">Top pick — Norris Point</span>
+        <div class="hotel-name">Neddies Harbour Inn</div>
+        <div class="hotel-desc">The finest place to stay in the park. 4.5-star boutique inn on the Bonne Bay fjord with Tablelands and mountain views. Home of Black Spruce Restaurant. Spa, sauna, hot tub. Swiss-owned and immaculately run since 1997.</div>
+        <div class="hotel-nights">Norris Point · ~$220–$385/night</div>
+        <a class="hotel-link" href="https://theinn.ca" target="_blank">theinn.ca ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-luxury">Luxury — Norris Point</span>
+        <div class="hotel-name">Sugar Hill Inn</div>
+        <div class="hotel-desc">4.5-star country inn on a hillside above Norris Point. Ten spacious suites, many with private decks and mountain views. Cedar ceilings, hot tub, sauna, electric bikes for rent. Chanterelles restaurant on-site. Setting the gold standard since 1992.</div>
+        <div class="hotel-nights">Norris Point · ~$166–$280/night</div>
+        <a class="hotel-link" href="https://sugarhillinn.ca" target="_blank">sugarhillinn.ca ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-mid">Mid-range — Rocky Harbour</span>
+        <div class="hotel-name">Ocean View Hotel</div>
+        <div class="hotel-desc">The largest hotel in Rocky Harbour — harbour-view dining room, Anchor Pub, suites with fireplace and jacuzzi available. Live traditional Newfoundland music on selected evenings. Great central location for the park.</div>
+        <div class="hotel-nights">Rocky Harbour · ~$149–$249/night</div>
+        <a class="hotel-link" href="https://theoceanview.ca" target="_blank">theoceanview.ca ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-mid">Mid-range — Rocky Harbour</span>
+        <div class="hotel-name">Fisherman's Landing Inn</div>
+        <div class="hotel-desc">Solid 3-star inn with outdoor jacuzzi, BBQ hut, firepit, fitness room and a Newfoundland art gallery on-site. Good value for the area and very convenient for the park trails and town restaurants.</div>
+        <div class="hotel-nights">Rocky Harbour · ~$120–$179/night</div>
+        <a class="hotel-link" href="https://www.fishermanslanding.ca" target="_blank">fishermanslanding.ca ↗</a>
+      </div>
+      <div class="hotel-card">
+        <span class="hotel-tier tier-value">Self-catering — Rocky Harbour</span>
+        <div class="hotel-name">Gros Morne Cabins</div>
+        <div class="hotel-desc">Oceanfront 1 &amp; 2-bedroom cabins operating since 1981. Kitchenettes, BBQs, hot tub, laundromat and campfire area. Great sunset views over the water. Perfect for a self-catering stay or families.</div>
+        <div class="hotel-nights">Rocky Harbour · ~$110–$175/night</div>
+        <a class="hotel-link" href="https://grosmornecabins.com" target="_blank">grosmornecabins.com ↗</a>
       </div>
     </div>
   </div>
@@ -1070,6 +1515,14 @@
     document.querySelectorAll('.day-pane').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('.day-tab').forEach(t => t.classList.remove('active'));
     document.getElementById('day-' + i).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  /* ── Town / hotel tabs ── */
+  function showTown(i, btn) {
+    document.querySelectorAll('.town-pane').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.town-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('town-' + i).classList.add('active');
     btn.classList.add('active');
   }
 
